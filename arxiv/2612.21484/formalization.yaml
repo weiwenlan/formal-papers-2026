@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv-2612.21484"
+  description: "Lean 4 formalization of \"Unit-central rings with stable range one\" (arxiv:2612.21484)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Unit-central rings with stable range one"
+    authors:
+      - "Dinesh Khurana"
+      - "Shubham Mittal"
+    id: "arxiv:2612.21484"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.21484"
+    source_category: "arxiv"
+    arxiv: "2612.21484"
+    arxiv_version: "v1"
+    submitted_date: "2026-12-14"
+    updated_date: "2026-12-14"
+
+classification:
+  arxiv:
+    - "math.RA"
+  msc2020:
+    - "16U60"
+    - "16U70"
+    - "19B10"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"
